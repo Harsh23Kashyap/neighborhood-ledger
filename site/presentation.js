@@ -1,0 +1,3 @@
+document.addEventListener('keydown',event=>{if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='e'){event.preventDefault();openEditor();}if(event.key==='Escape'){if(document.getElementById('ui-editor-modal').style.display!=='none'){closeSourceEditor();return;}if(isEditing)cancelEdits();}if((event.ctrlKey||event.metaKey)&&event.key==='0'){event.preventDefault();fs=1;adjSize(0);}});
+
+document.getElementById('page-tools').onclick=()=>{const b=document.getElementById('page-tools'),t=document.getElementById('ui-toolbar'),expanded=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(expanded));t.dataset.collapsed=String(!expanded);};

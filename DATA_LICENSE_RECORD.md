@@ -1,0 +1,3 @@
+# Data license verification
+
+The official UCI dataset landing page was fetched directly after the web tool failed to parse it. Saved sources/uci-page.html explicitly states Creative Commons Attribution4.0International and links https://creativecommons.org/licenses/by/4.0/legalcode . This resolves the earlier provisional redistribution concern in the prospectively frozen SOURCE_READING.md and protocol-era design notes. Those records stay unchanged as historical evidence. The daily731-row CSV and originalREADME may be included with source attribution and the UCI source/license link. The large archive/hourlydataset is unnecessary and should remain excluded from the public release.

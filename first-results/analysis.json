@@ -1,0 +1,61 @@
+{
+  "complete": true,
+  "days": 603,
+  "predictions": 6633,
+  "months": 20,
+  "primary_ridge_minus_linear_MSE": -39556.55759541151,
+  "paired_month_bootstrap_95": [
+    -135943.99273729319,
+    14009.6615048136
+  ],
+  "ridge_better_days": 266,
+  "ridge_worse_days": 337,
+  "ties": 0,
+  "methods": {
+    "0.125:constant": {
+      "RMSE": 2031.7239793583249,
+      "MAE": 1721.0193296571808
+    },
+    "0.125:linear": {
+      "RMSE": 1014.1345929369468,
+      "MAE": 726.0416968107851
+    },
+    "0.125:ridge": {
+      "RMSE": 994.5809183088568,
+      "MAE": 725.8922913321418
+    },
+    "2.0:constant": {
+      "RMSE": 1508.9287135907744,
+      "MAE": 1231.8728298411927
+    },
+    "2.0:linear": {
+      "RMSE": 914.6067191946833,
+      "MAE": 630.345961383756
+    },
+    "2.0:ridge": {
+      "RMSE": 892.7199410793122,
+      "MAE": 628.5701676080496
+    },
+    "6.0:constant": {
+      "RMSE": 1069.9847480110197,
+      "MAE": 840.1799947578561
+    },
+    "6.0:linear": {
+      "RMSE": 825.0779737681876,
+      "MAE": 563.4530291742882
+    },
+    "6.0:ridge": {
+      "RMSE": 801.7447170767907,
+      "MAE": 557.5689631678327
+    },
+    "persistence": {
+      "RMSE": 1117.100871993642,
+      "MAE": 773.3499170812604
+    },
+    "global_ridge": {
+      "RMSE": 1002.492338354725,
+      "MAE": 733.6324612430575
+    }
+  },
+  "scope": "Retrospective conditional demand regression on one historical city; realized current weather; no language model or future forecasting claim"
+}

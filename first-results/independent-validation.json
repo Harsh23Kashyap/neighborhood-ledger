@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "days": 603,
+  "predictions_checked": 6633,
+  "method": "Independent augmented ridge least-squares oracle; every saved prediction, chronology, query and signed influence reconstruction",
+  "not_checked": "No exact source language-model reproduction; no operational future-weather forecast"
+}

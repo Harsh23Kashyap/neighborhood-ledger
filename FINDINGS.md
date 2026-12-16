@@ -1,0 +1,13 @@
+# Neighborhood Ledger — first results
+
+603 consecutive held-out daily records, each estimated from its strictly earlier history;6633 finite predictions across11 fixed estimator/temperature combinations. All predictions independently validated using augmented ridge least squares, and aggregate arithmetic/month bootstrap checked separately. First run finished0.882s on this machine; this is a smallCPU study, not hardware or neural-training comparison.
+
+Primary at preregistered inverse temperature2: fixed slope ridge minus unpenalized local linear mean square error **−39556.56 squared rentals**. Paired20calendar-month bootstrap95% interval **[−135943.99,+14009.66] includeszero**. RMSE892.72 vs914.61rentals;MAE628.57vs630.35. Ridge is better on266days and worse on337. A lower average squared error is therefore not a uniformly better estimator or a demonstrated general benefit.
+
+Controls at beta2: localconstantRMSE1508.93, persistence1117.10, globalridge1002.49. Secondary beta6 ridge801.74vsunpenalized825.08;beta.125994.58vs1014.13. These predeclared secondary temperatures do not replace the beta2 primary or establish a tuned winner.
+
+This applies local-linear associative memory to historical conditional demand estimation. The ridge penalty is an established statistical technique; no new architecture, language-model improvement or sourcepaper reproduction claimed. Same-day realized weather is provided, not forecast; current rentalcount/casual/registered never enters current features. Single city2011–2012 and only20testmonths; calendarcluster bootstrap is descriptive uncertainty under a limited resampling model, not deployment confidence.
+
+Execution caveat: a pre-run committed-byte assertion failed because Git normalized input line endings. The shell sequence incorrectly proceeded. The runner's independent frozen working-file hash gate passed, and the sole603day run completed. Exact rawbytes and code/protocol hashes were frozen before outcomes; committedCSV had equivalent text but different newlines. Firstfailure is preserved in qa/first-execution-gate-failure.json; currentGitinputbytes corrected to original under -text attributes after execution. No second study run or results rewrite occurred. Do not describe the pre-run committed-byte check as passing.
+
+Source: Wang,Shi,Fox,JMLR27(169),2026,Eq50/Eq52–54 and numerical conditioning discussion. Data: UCI275 BikeSharing,DOI10.24432/C5W894; HadiFanaee-T,JoãoGama,2013,DOI10.1007/s13748-013-0040-3. Full source reading and figures recorded separately. Source archive redistribution rights still unverified; private raw data should not be packaged for publication until resolved.

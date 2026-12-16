@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "days": 603,
+  "methods": 11,
+  "bootstrap_replicates": 10000,
+  "scope": "Separate arithmetic/aggregation and month-resampling implementation from saved outcomes; no experiment rerun"
+}

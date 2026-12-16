@@ -1,0 +1,8 @@
+{
+ "failure":"A pre-execution working-versus-committed byte assertion failed for sources/day.csv because Git had normalized CRLF to LF before -text attributes were added.",
+ "execution_still_started":true,
+ "mechanism":"Shell command sequence did not stop after the preceding Python assertion; the runner then independently verified all frozen working-file hashes and completed its sole603day pass.",
+ "interpretation":"Code, protocol and exact raw-input SHA hashes were prospectively frozen; committed CSV text had equivalent fields but different newline bytes. This is a sequencing/control failure, not a valid claim that the committed-byte gate passed before execution.",
+ "recovery":"Preserve first results and original commits. Re-add original unchanged input bytes with git add --renormalize under explicit -text attributes. No study rerun or outcome tuning.",
+ "study_outputs_inspected_at_receipt":"Completion metadata only; predictions and aggregate values not yet inspected."
+}

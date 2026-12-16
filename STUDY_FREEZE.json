@@ -1,0 +1,12 @@
+{
+  "state": "prospective_before_first_predictions",
+  "sha256": {
+    "PROTOCOL.md": "87bb7ff0b750f15e62a71a98576f81c767d4bb34df31d7f2d274be4f2b9e1e84",
+    "SOURCE_READING.md": "0235fec9935267ce8d13b21241442df2ab584b6abc58b508ff8cf1e59a3d26f1",
+    "sources/day.csv": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be",
+    "sources/Readme.txt": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175",
+    "study/run.py": "ced50038313bb630f7ef21a02029bcfe0665f843eabbd75b4ff48ad88f500843",
+    "study/analyze.py": "5d075ec5c83b7874a5c1d3766ac9b4bb9a6b3e39c09523c500feeed9c4d2a42b",
+    "study/validate.py": "ecf3b0eb42e29c4db21c01fda579b1a996f83e5dad13eff73fda7930cc5d79d7"
+  }
+}

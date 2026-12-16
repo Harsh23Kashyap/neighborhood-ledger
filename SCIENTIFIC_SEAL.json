@@ -1,0 +1,11 @@
+{
+  "scope": "First unmodified execution and independently checked outputs",
+  "sha256": {
+    "first-results/days.jsonl": "8ba730d703ed572daef1220a1557d8ee99fe38d236bce2b09cfacfcb1d584a37",
+    "first-results/independent-summary-check.json": "0dbf0c4b8363de44415abfca076be39d10d0c4dac7b80f4cedfd825f2e9035f2",
+    "first-results/execution-complete.json": "b1fad3597d7b6282a94227bf48b3b3e6426976913ffeb61d7f984d6a00d92fae",
+    "first-results/execution-start.json": "b6b5a65757bca0da3af8a7579968a02182869969349ccd8cd4cc199a4cb8b7a1",
+    "first-results/analysis.json": "8f39f7cb2103f130e333d933b0fa20501e0052ee5b5dd4b78c931c220d8baa57",
+    "first-results/independent-validation.json": "09d9d3d5fe34635e1ed34d8da32725d936882a4acf19d151e898f6b56355acfb"
+  }
+}
